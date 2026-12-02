@@ -1,1 +1,70 @@
-/phase-01/session-003/stack_frames
+# Build directories
+build/
+
+# Compiled objects and libraries
+*.o
+*.a
+*.so
+*.out
+*.exe
+
+# Preprocessed C files
+*.i
+
+# Debugging artifacts
+*.core
+core
+core.[0-9]*
+.gdb_history
+
+# Compiler coverage artifacts
+*.gcno
+*.gcda
+*.gcov
+
+# Python utilities
+__pycache__/
+*.pyc
+.venv/
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
+# Generated build artifacts
+build/
+*.o
+*.a
+*.so
+*.out
+*.exe
+*.i
+
+# Debugging artifacts
+*.core
+core
+core.[0-9]*
+.gdb_history
+
+# Coverage artifacts
+*.gcno
+*.gcda
+*.gcov
+
+# Python utilities
+__pycache__/
+*.pyc
+.venv/
+
+# Editor temporary files
+*.swp
+*.swo
+*~
+
+# Operating system artifacts
+.DS_Store
+Thumbs.db
